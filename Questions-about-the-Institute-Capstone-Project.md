@@ -1,1 +1,1 @@
-Please use this wiki to ask questions about the Institute capstone project. Simply click EDIT and enter your question below.  
+Please use this wiki to ask questions about the **Institute capstone project**. Simply click the Edit button to right and enter your question below.  
