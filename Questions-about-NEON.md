@@ -1,1 +1,1 @@
-Here is an example answer.
+Please use this wiki to ask questions about **the NEON project and data**. Simply click the Edit button to right and enter your question below.
